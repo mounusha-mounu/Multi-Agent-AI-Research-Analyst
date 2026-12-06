@@ -11,6 +11,10 @@ Researcher, Analyst, Fact Checker, and Report Writer.
 - Streamlit user interface
 - Markdown report download and local saving
 
+## Screenshot
+
+![Multi-Agent AI Research Analyst application interface](assets/app-screenshot.png)
+
 ## Requirements
 - Python 3.13.3 (recommended for this project)
 - Groq API key
